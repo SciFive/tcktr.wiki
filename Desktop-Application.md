@@ -1,0 +1,1 @@
+This page describes the functionality and explains the coding structure created to implement the desktop application. 
