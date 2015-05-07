@@ -1,0 +1,1 @@
+This page details the structure and implementation of the website. 
