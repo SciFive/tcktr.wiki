@@ -1,12 +1,12 @@
-Creator: SciFive (Web Science Group Five)  
+**Creator**: SciFive (Web Science Group Five)  
 
-Class: ITWS 4500 Web Science Systems Development  
+**Class**: ITWS 4500 Web Science Systems Development  
 
-Instructor: Professor Plotka  
+**Instructor**: Professor Plotka  
 
-File Name: Home Wiki page  
+**File Name**: Home Wiki page  
 
-Purpose: Information regarding the development of the tcktr.  
+**Purpose**: Information regarding the development of the tcktr.  
  
 Last Modified: 7 May 2014  
 
