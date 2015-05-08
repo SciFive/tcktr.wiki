@@ -8,7 +8,7 @@
 
 **Purpose**: This page describes the functionality and explains the coding structure created to implement the website.
 
-Last Modified: 7 May 2014
+**Last Modified**: 7 May 2014
 
 
 The website is comprised of a login/register feature, a "Find Shows" capability, and a "Reserve Show" feature. 
