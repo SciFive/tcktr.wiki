@@ -8,7 +8,7 @@
 
 **Purpose**: Information regarding the development of the tcktr.  
  
-Last Modified: 7 May 2014  
+**Last Modified**: 7 May 2014  
 
 
 Welcome to the tcktr wiki! This is a repository of all documentation needed to understand the code which was created for the application. This home page provides a high-level overview of what the group accomplished throughout the semester. 
