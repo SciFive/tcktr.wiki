@@ -4,7 +4,7 @@
 
 **Instructor**: Professor Plotka
 
-**File Name**: Home Wiki page
+**File Name**: Desktop Application Wiki page
 
 **Purpose**: This page describes the functionality and explains the coding structure created to implement the desktop application. 
 
